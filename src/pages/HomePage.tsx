@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Plus, FolderOpen, Box } from 'lucide-react';
+import ThemeToggle from '@/components/layout/ThemeToggle';
 
 const recentModules = [
   { name: 'hr', description: 'Human Resources', version: '1.0.0', entities: 3, useCases: 8 },
@@ -33,6 +34,7 @@ export function HomePage() {
           <Button size="lg" variant="outline">
             <FolderOpen className="h-5 w-5 mr-2" /> Open Module
           </Button>
+          <ThemeToggle />
         </div>
 
         {/* Recent Modules */}

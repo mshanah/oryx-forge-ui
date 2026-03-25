@@ -4,6 +4,7 @@ import { Badge } from '@/components/ui/badge';
 import { useModuleStore } from '@/store/module-store';
 import { Save, Play, Download, Undo2, Redo2 } from 'lucide-react';
 import { forgeApi } from '@/services/api';
+import ThemeToggle from './ThemeToggle';
 
 export function TopBar() {
   const definition = useModuleStore((s) => s.definition);
@@ -75,6 +76,7 @@ export function TopBar() {
           <Play className="h-4 w-4 mr-2" />
           {generating ? 'Generating...' : 'Generate'}
         </Button>
+        <ThemeToggle/>
       </div>
     </header>
   );
